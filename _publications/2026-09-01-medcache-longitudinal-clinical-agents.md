@@ -6,10 +6,10 @@ permalink: /publication/2026-medcache-longitudinal-clinical-agents
 excerpt: 'A hybrid memory framework that keeps clinical agents accurate and efficient across multi-visit, multi-specialty patient histories.'
 date: 2026-09-01
 paperurl: 'https://arxiv.org/abs/2608.29528'
-venue: 'arXiv preprint'
+venue: 'AAAI Conference on Artificial Intelligence (AAAI) 2027'
 ---
 
-**Hei Ting Chan**, Chenwei Wu, Xueshen Liu, Boyuan Zheng, Liyue Shen, Jiasi Chen, & Z. Morley Mao — *arXiv preprint arXiv:2608.29528.* [First author.]
+**Hei Ting Chan**, Chenwei Wu, Xueshen Liu, Boyuan Zheng, Liyue Shen, Jiasi Chen, & Z. Morley Mao — *AAAI Conference on Artificial Intelligence (AAAI) 2027.* [First author; Accepted.]
 
 ## Summary
 
