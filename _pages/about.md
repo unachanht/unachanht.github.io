@@ -22,7 +22,9 @@ redirect_from:
 
 My research sits at the intersection of **network systems** and **machine learning systems**. I'm interested in how ML can make networks more adaptive and efficient, and how careful systems design can make ML more reliable and deployable — especially in resource-constrained environments.
 
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1em; margin: 1.5em 0;">
+Lately I'm especially excited about **memory for AI agents**: how agents that work over long horizons, like clinical assistants following a patient across years of visits or computer-use agents working through long tasks, should decide what to remember, keep it accurate over time, and retrieve it efficiently.
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1em; margin: 1.5em 0;">
   <div style="border: 1px solid #e5e5e5; border-radius: 8px; padding: 1em;">
     <h3 style="margin-top: 0;">⚙️ ML Systems Efficiency</h3>
     <p style="margin-bottom: 0;">Making large multimodal models cheaper and faster to serve.</p>
@@ -31,6 +33,10 @@ My research sits at the intersection of **network systems** and **machine learni
     <h3 style="margin-top: 0;">🏥 Medical AI</h3>
     <p style="margin-bottom: 0;">ML systems for clinical screening in rural settings.</p>
   </div>
+  <div style="border: 1px solid #e5e5e5; border-radius: 8px; padding: 1em;">
+    <h3 style="margin-top: 0;">🧠 Agent Memory</h3>
+    <p style="margin-bottom: 0;">Efficient, temporally valid memory for long-horizon agents.</p>
+  </div>
 </div>
 
 Before Michigan, I earned my B.S. in Computer Science and Data Science at the **University of Wisconsin–Madison**, where I worked with [Prof. Paul Barford](https://pages.cs.wisc.edu/~pb/) in the DNS Research Group on reinforcement learning for structured domain-name generation.
@@ -38,6 +44,10 @@ Before Michigan, I earned my B.S. in Computer Science and Data Science at the **
 ---
 
 ## Publications
+
+**[MedCache: Efficient and Temporally Valid Memory for Longitudinal Clinical Agents](https://arxiv.org/abs/2608.29528)** \\
+<u>Hei Ting Chan</u>, Chenwei Wu, Xueshen Liu, Boyuan Zheng, Liyue Shen, Jiasi Chen, & Z. Morley Mao \\
+*Accepted to AAAI Conference on Artificial Intelligence (AAAI) 2027.* 🎉
 
 **[A Cloud–Edge System for Multimodal Clinical Screening in Resource-Constrained Rural Settings](https://arxiv.org/abs/2608.12745)** \\
 <u>Hei Ting Chan</u>, Chenwei Wu, Xueshen Liu, Zesen Zhao, Boyuan Zheng, Luis Filipe Nakayama, Michael G. Morley, Liyue Shen, Jiasi Chen, & Z. Morley Mao \\
