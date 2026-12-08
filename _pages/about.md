@@ -55,5 +55,4 @@ Y. Zhang, Y. Wang, Y. Hsieh, et al., including <u>Hei Ting Chan</u> \\
 
 ## Elsewhere
 
-- 📝 [Blog posts](/year-archive/)
 - 📋 [CV](/cv/)
