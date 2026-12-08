@@ -39,6 +39,10 @@ Before Michigan, I earned my B.S. in Computer Science and Data Science at the **
 
 ## Publications
 
+**[MedCache: Efficient and Temporally Valid Memory for Longitudinal Clinical Agents](https://arxiv.org/abs/2608.29528)** \\
+<u>Hei Ting Chan</u>, Chenwei Wu, Xueshen Liu, Boyuan Zheng, Liyue Shen, Jiasi Chen, & Z. Morley Mao \\
+*arXiv preprint, 2026.*
+
 **[A Cloud–Edge System for Multimodal Clinical Screening in Resource-Constrained Rural Settings](https://arxiv.org/abs/2608.12745)** \\
 <u>Hei Ting Chan</u>, Chenwei Wu, Xueshen Liu, Zesen Zhao, Boyuan Zheng, Luis Filipe Nakayama, Michael G. Morley, Liyue Shen, Jiasi Chen, & Z. Morley Mao \\
 *Accepted to Machine Learning for Healthcare (MLHC) 2026.* 🎉

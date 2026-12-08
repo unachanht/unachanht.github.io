@@ -4,7 +4,7 @@ collection: publications
 category: papers
 permalink: /publication/2026-cloud-edge-clinical-screening
 excerpt: 'A cloud–edge ML system for multimodal clinical screening in rural settings with limited compute and connectivity.'
-date: 2026-01-01
+date: 2026-08-14
 paperurl: 'https://arxiv.org/abs/2608.12745'
 venue: 'Machine Learning for Healthcare (MLHC) 2026'
 ---

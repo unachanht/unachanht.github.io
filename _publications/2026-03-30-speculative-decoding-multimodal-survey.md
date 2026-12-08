@@ -4,7 +4,7 @@ collection: publications
 category: papers
 permalink: /publication/2026-speculative-decoding-multimodal-survey
 excerpt: 'A survey of speculative decoding techniques for accelerating inference in multimodal models.'
-date: 2026-01-02
+date: 2026-03-30
 paperurl: 'https://www.preprints.org/manuscript/202603.2344'
 venue: 'Preprint; target venue: Transactions on Machine Learning Research (TMLR)'
 ---

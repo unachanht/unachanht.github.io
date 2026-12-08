@@ -20,6 +20,8 @@ Education
 
 Publications
 ======
+* **[MedCache: Efficient and Temporally Valid Memory for Longitudinal Clinical Agents](https://arxiv.org/abs/2608.29528).**
+  <u>Chan, H.T.</u>, Wu, C., Liu, X., Zheng, B., Shen, L., Chen, J., & Mao, Z.M. (2026). *arXiv preprint arXiv:2608.29528.* [First author.]
 * **[A Cloud–Edge System for Multimodal Clinical Screening in Resource-Constrained Rural Settings](https://arxiv.org/abs/2608.12745).**
   <u>Chan, H.T.</u>, Wu, C., Liu, X., Zhao, Z., Zheng, B., Nakayama, L.F., Morley, M.G., Shen, L., Chen, J., & Mao, Z.M. (2026). *Accepted to Machine Learning for Healthcare (MLHC) 2026.* [First author.]
 * **[Speculative Decoding for Multimodal Models: A Survey](https://www.preprints.org/manuscript/202603.2344).**
