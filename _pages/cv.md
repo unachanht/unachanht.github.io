@@ -20,6 +20,8 @@ Education
 
 Publications
 ======
+* **[Evaluating and Understanding Agent Memory Systems for Chronic Care](https://openreview.net/forum?id=yzUGcu9Zit).**
+  Wu, C.\*, Wang, Z.\*, <u>Chan, H.T.</u>\*, Hsu, H.-L., Zheng, B., Ding, J.-E., Restrepo, D., Hu, P., Zhang, D., Nakayama, L.F., Morley, M.G., Mao, Z.M., Hung, F.M., & Shen, L. (2026). *Accepted to International Conference on Learning Representations (ICLR) 2027.* [Co-first author; \*equal contribution.]
 * **[MedCache: Efficient and Temporally Valid Memory for Longitudinal Clinical Agents](https://arxiv.org/abs/2608.29528).**
   <u>Chan, H.T.</u>, Wu, C., Liu, X., Zheng, B., Shen, L., Chen, J., & Mao, Z.M. (2026). *Accepted to AAAI Conference on Artificial Intelligence (AAAI) 2027.* [First author.]
 * **[A Cloud–Edge System for Multimodal Clinical Screening in Resource-Constrained Rural Settings](https://arxiv.org/abs/2608.12745).**
