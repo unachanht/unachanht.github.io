@@ -45,6 +45,10 @@ Before Michigan, I earned my B.S. in Computer Science and Data Science at the **
 
 ## Publications
 
+**[Evaluating and Understanding Agent Memory Systems for Chronic Care](https://openreview.net/forum?id=yzUGcu9Zit)** \\
+C. Wu\*, Z. Wang\*, <u>Hei Ting Chan</u>\*, H.-L. Hsu, B. Zheng, J.-E. Ding, D. Restrepo, P. Hu, D. Zhang, L. F. Nakayama, M. G. Morley, Z. M. Mao, F. M. Hung, & L. Shen (\*equal contribution) \\
+*Accepted to International Conference on Learning Representations (ICLR) 2027.* 🎉
+
 **[MedCache: Efficient and Temporally Valid Memory for Longitudinal Clinical Agents](https://arxiv.org/abs/2608.29528)** \\
 <u>Hei Ting Chan</u>, Chenwei Wu, Xueshen Liu, Boyuan Zheng, Liyue Shen, Jiasi Chen, & Z. Morley Mao \\
 *Accepted to AAAI Conference on Artificial Intelligence (AAAI) 2027.* 🎉
